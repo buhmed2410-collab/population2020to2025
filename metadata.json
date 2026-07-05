@@ -1,0 +1,6 @@
+{
+  "name": "Dhofar Governorate Demographic Observatory",
+  "description": "Interactive demographic observatory dashboard and health planning simulator for Dhofar Governorate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
